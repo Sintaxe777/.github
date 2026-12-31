@@ -1,4 +1,7 @@
-# Sintaxe
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sintaxe777/.github/main/profile/escuro.svg">
+  <img alt="Sintaxe · Laboratório independente de percepção, acaso e IA" width="1200" src="https://raw.githubusercontent.com/Sintaxe777/.github/main/profile/claro.svg">
+</picture>
 
 Laboratório independente de [Mateus Abreu](https://github.com/apofenia7). Investigamos como reconhecemos padrões e o que podemos concluir a partir deles. Cada trabalho começa com uma pergunta que o leitor pode experimentar.
 
