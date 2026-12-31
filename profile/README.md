@@ -1,10 +1,10 @@
-<img src="https://raw.githubusercontent.com/Sintaxe777/.github/main/profile/s1ntaxis.svg" width="1200" alt="S1ntaxis. Laboratório independente de pesquisa, inovação e soluções. Quarenta e quatro elipses formam uma figura que parece ter volume.">
+<img src="https://raw.githubusercontent.com/Sintaxe777/.github/main/profile/iris.svg" width="1200" alt="S1ntaxis. Laboratório independente de pesquisa, inovação e soluções. Quarenta e quatro elipses formam a íris violeta de um olho com uma linha diagonal sobre a pupila.">
 
 A **S1ntaxis** é o laboratório independente de [Mateus Abreu](https://github.com/apofenia7). Criamos experimentos sobre percepção e música que você pode explorar no navegador.
 
 ## 01 · O teste
 
-Na imagem de abertura, 44 elipses dão a impressão de volume. Agora, olhe para 44 pontos.
+Na capa, 44 elipses formam uma íris. O que você enxerga em 44 pontos?
 
 *Se você encontra cinco pontos em linha, alguém os colocou ali de propósito?*
 
